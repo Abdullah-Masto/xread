@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xread"
+version = "0.1.0"
+description = "Read public X (Twitter) posts, profiles, timelines, threads and long-form Articles without an account"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+authors = [{ name = "Abdullah-Masto" }]
+keywords = ["x", "twitter", "cli", "reader", "fxtwitter", "public-data"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Utilities",
+]
+dependencies = ["httpx>=0.27"]
+
+[project.scripts]
+xread = "xread.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Abdullah-Masto/xread"
+Repository = "https://github.com/Abdullah-Masto/xread"
+Issues = "https://github.com/Abdullah-Masto/xread/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
